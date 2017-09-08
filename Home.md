@@ -24,16 +24,16 @@ Welcome to the cht2017 wiki!
 
 ||20170827|
 |---:|---:|
-|# of distinct users||
-|# of records||
+|# of distinct users|160329|
+|# of records|14821229|
 
 
 *Coreview* (filtered data) 
 
 ||20170819|20170820|20170821|20170822|20170823|20170824|20170825|
 |---:|---:|---:|---:|---:|---:|---:|---:|
-|# of distinct users||||||||
-|# of records|
+|# of distinct users|926|952|944|962|946|909|810
+|# of records|89126|83305|84057|79255|90655|85316|73357
 
 *Signal* (filtered data)
 
